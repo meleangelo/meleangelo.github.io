@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://meleangelo.github.io/sitemap.xml

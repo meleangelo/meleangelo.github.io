@@ -1,0 +1,82 @@
+[
+  {
+    "date": "Summer 2025",
+    "text": "I joined Wayfair as an Economist."
+  },
+  {
+    "date": "April 2025",
+    "text": "Seminar at George Mason University, Department of Statistics"
+  },
+  {
+    "date": "November 2024",
+    "text": "New version of the paper on software networks, with new title [Vulnerability Webs: Systemic Risk in Software Networks](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5013411)"
+  },
+  {
+    "date": "November 15, 2024",
+    "text": "Seminar presentation at University of Glasgow"
+  },
+  {
+    "date": "November 5, 2024",
+    "text": "Seminar at Tippie School of Business - University of Iowa"
+  },
+  {
+    "date": "October 2024",
+    "text": "Presented 2 papers at Midwest Econometrics Group 2024 at University of Kentucky"
+  },
+  {
+    "date": "August 2024",
+    "text": "Presentation at ESIF ML+AI Conference in Cornell"
+  },
+  {
+    "date": "July 2024",
+    "text": "Presentation at Workshop on Empirical Estimation of Games in Stony Brook"
+  },
+  {
+    "date": "June 2024",
+    "text": "Paper on software networks was presented at EC24 in Yale"
+  },
+  {
+    "date": "April 2024",
+    "text": "Presented at the Conference on Peer Effects and Networks at Tippie SChool of Business - University of Iowa"
+  },
+  {
+    "date": "February 2024",
+    "text": "New version of the working paper [A Strategic Model of Software Dependency Networks](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4318082) with [Co-Pierre Georg](https://cogeorg.github.io), Cornelius Fritz and Michael Schweinberger."
+  },
+  {
+    "date": "December 2023",
+    "text": "I have finished my sabbatical at UPENN and I am back to JHU Carey."
+  },
+  {
+    "date": "August 2023",
+    "text": "I started my sabbatical at UPENN Economics Department."
+  },
+  {
+    "date": "August 2023",
+    "text": "[A model of inter-organizational network formation](files/firmnetworks_ergm_may2023.pdf) (with [Shweta Gaonkar](http://shwetagaonkar.com)) has been accepted at *Journal of Economic Behavior and Organization*. We study a model of network formation with application to the venture capital co-investment decisions. We also show how entry or minimum capital requirements modify the structure of the network, by simulating the estimated model in these couterfactual scenarios."
+  },
+  {
+    "date": "May 2023",
+    "text": "[Homophily and Community Structure at Scale: An Application to a Large Professional Network](files/PP-Article.pdf), (with Juan Nelson Martinez Dahbura, Shota Komatsu and Takanori Nishida), is now out in *AEA Papers and Proceedings 2023*. We study the formation of professional networks using data from Eight, a contact management and social network app from Sansan, Inc. in Japan. We find homophily and shared contacts are the main determinants of professional contacts, using a structural modeling approach and a scalable estimation method for large networks."
+  },
+  {
+    "date": "April 2023",
+    "text": "I have received an [IDIES Seed Funding Grant](https://www.idies.jhu.edu/2023-seed-awardees/) to study software dependency networks (with [Co-Pierre Georg](https://cogeorg.github.io))."
+  },
+  {
+    "date": "January 2023",
+    "text": "[Approximate Variational Estimation for a Model of Network Formation](https://direct.mit.edu/rest/article-abstract/105/1/113/98191/Approximate-Variational-Estimation-for-a-Model-of?redirectedFrom=fulltext) with [Lingjiong Zhu](http://www.math.fsu.edu/People/faculty.php?id=1472), is now out in the  *Review of Economics and Statistics*  105 (1): 113–124. We show that a mean-field variational approximation of the ERGM normalizing constant has vanishingly small error in large networks. We suggest a simple iterative algorithm to estimate the model that scales in order $n^2$ steps."
+  },
+  {
+    "date": "January 2023",
+    "text": "New paper [Homophily and Community Structure at Scale: An Application to a Large Professional Network](files/PP-Article.pdf) with Juan Nelson Martinez Dahbura, Shota Komatsu and Takanori Nishida, forthcoming at *AEA Papers and Proceedings*. We study the formation of professional networks using data from Eight, a contact management and social network app from Sansan, Inc. in Japan. We find homophily and shared contacts are the main determinants of professional contacts, using a structural modeling approach and a scalable estimation method for large networks."
+  },
+  {
+    "date": "January 2023",
+    "text": "New working paper [A Strategic Model of Software Dependency Networks](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4318082) with [Co-Pierre Georg](https://cogeorg.github.io). We study the emergence of dependency networks among software packages, guided by a structural model of network formation. We find evidence that externalities, competition and homophily contribute to the shape of the dependency network."
+  },
+  {
+    "date": "October 2022",
+    "text": "Our paper [Spectral estimation of large stochastic blockmodels with discrete nodal covariates](files/grdpg_march2021.pdf)with [Lingxin Hao](https://soc.jhu.edu/directory/lingxin-hao), [Joshua Cape](https://jcape1.github.io) and [Carey Priebe](https://www.ams.jhu.edu/~priebe/), is forthcoming at *Journal of Business and Economic Statistics*. We show that we can estimate SBMs with discrete nodal covariates using Adjacency Spectral Embeddings (ASE). This method scales very well with the size of the network and faster than variational EM algorithms. We also provide a CLT for the estimated covariate parameters. Works well in a random effect approach, and for most (nondegenerate) fixed effects approaches."
+  }
+]

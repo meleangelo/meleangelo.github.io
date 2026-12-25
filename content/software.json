@@ -1,0 +1,38 @@
+[
+  {
+    "name": "bigergm",
+    "description": "R toolbox for fitting, simulating and diagnosing hierarchical exponential-family network models at scale.",
+    "url": "https://cran.r-project.org/package=bigergm",
+    "related": "A structural model of business card exchange networks"
+  },
+  {
+    "name": "grdpg",
+    "description": "Spectral estimation for stochastic blockmodels with covariates.",
+    "url": "https://github.com/meleangelo/grdpg",
+    "related": "Spectral estimation of large stochastic blockmodels with discrete nodal covariates"
+  },
+  {
+    "name": "mfergm",
+    "description": "Replication code for mean-field variational estimation of network formation models.",
+    "url": "https://github.com/meleangelo/mfergm",
+    "related": "Approximate Variational Estimation for a Model of Network Formation"
+  },
+  {
+    "name": "netnew",
+    "description": "R replication package for the structural model of dense network formation.",
+    "url": "https://github.com/meleangelo/netnew",
+    "related": "A structural model of dense network formation"
+  },
+  {
+    "name": "lighthergm",
+    "description": "R library for scalable estimation of hierarchical exponential random graph models.",
+    "url": "https://github.com/sansan-inc/lighthergm",
+    "related": "A structural model of business card exchange networks"
+  },
+  {
+    "name": "segnet",
+    "description": "Replication files for the structural approach to segregation within schools.",
+    "url": "https://github.com/meleangelo/segnet",
+    "related": "Does school desegregation promote diverse interactions? An equilibrium model of segregation within schools"
+  }
+]
