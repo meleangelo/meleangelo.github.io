@@ -31,7 +31,7 @@
       const query = search.value.trim().toLowerCase();
       let count = 0;
       rows.forEach(row => {
-        const show = (!query || row.textContent.toLowerCase().includes(query)) && (!status.value || row.dataset.status === status.value) && (!topic.value || row.dataset.topic === topic.value) && (!year.value || row.dataset.year === year.value);
+        const show = (!query || (row.textContent+" "+row.dataset.author).toLowerCase().includes(query)) && (!status.value || row.dataset.status === status.value) && (!topic.value || row.dataset.topic === topic.value) && (!year.value || row.dataset.year === year.value);
         row.hidden = !show; if(show) count++;
       });
       sections.forEach(section => section.hidden = ![...section.querySelectorAll('.publication')].some(row => !row.hidden));

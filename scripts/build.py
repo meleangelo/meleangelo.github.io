@@ -41,7 +41,7 @@ def layout(name,title,description,body):
     PAGES[path]=f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{e(description)}"><meta name="theme-color" content="#f7f5ef"><meta property="og:title" content="{e(title)} | Angelo Mele"><meta property="og:description" content="{e(description)}"><link rel="canonical" href="https://meleangelo.github.io/{'' if name=='index' else path}"><link rel="stylesheet" href="assets/site.css"><link rel="alternate" type="application/rss+xml" href="feed.xml" title="Research updates"><script src="assets/site.js" defer></script><title>{e(title)} | Angelo Mele</title></head>
 <body><a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="container header-inner"><a class="brand" href="index.html">Angelo Mele<span>.</span></a><button type="button" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav" aria-label="Main navigation">{nav}</nav><button type="button" class="theme-toggle" aria-label="Switch color theme" title="Switch color theme"><span aria-hidden="true">◐</span></button></div></header>
-<main id="main">{body}</main><footer class="site-footer"><div class="container footer-inner"><div><a class="brand" href="index.html">Angelo Mele<span>.</span></a><p>Economist &amp; data scientist</p></div><div class="footer-links">{link('Email','mailto:'+P['email'])}{link('GitHub',P['github'])}{link('LinkedIn',P['linkedin'])}{link('Scholar search',P['scholar'])}{link('Academic CV',P['cv'])}{link('Contact','contact.html')}{link('Links','links.html')}</div><p class="footer-note">Research, code and notes.</p></div></footer></body></html>'''
+<main id="main">{body}</main><footer class="site-footer"><div class="container footer-inner"><div><a class="brand" href="index.html">Angelo Mele<span>.</span></a><p>Economist &amp; data scientist</p></div><div class="footer-links">{link('Email','mailto:'+P['email'])}{link('GitHub',P['github'])}{link('LinkedIn',P['linkedin'])}{link('Scholar search',P['scholar'])}{link('Academic CV',P['cv'])}{link('Contact','contact.html')}{link('Links','links.html')}</div></div></footer></body></html>'''
 def header(kicker,title,desc='',extra=''):
     return f'<section class="container page-intro"><p class="kicker">{e(kicker)}</p><h1>{e(title)}</h1>'+ (f'<p class="lead">{e(desc)}</p>' if desc else '')+extra+'</section>'
 def section_head(title,action='',href=''):
@@ -82,11 +82,7 @@ def paper_row(p):
     # Title includes full publication title; link primary paper when available.
     title=link(p['title'],p['url']) if p['url'] else e(p['title'])
     detail=md(p['details'])
-    bib=''
-    if p['status']=='Published':
-      # BibTeX titles with source-derived date only; omit incomplete author fields rather than invent entries.
-      bib=f'<details class="citation"><summary>Citation details</summary><p>{e(p["title"])}. {detail}</p></details>'
-    return f'<article id="{id}" class="publication" data-status="{e(p["status"])}" data-topic="{e(p["topic"])}" data-year="{e(p["year"] or "")}"><p class="paper-label">{e(p["year"] or p["status"])}<span>{e(p["topic"])}</span></p><div><h3>{title}</h3><p>{detail}</p>'+ (f'<ul class="resources">{resources}</ul>' if resources else '')+f'<div class="paper-actions">{main_link}{bib}</div></div></article>'
+    return f'<article id="{id}" class="publication" data-status="{e(p["status"])}" data-topic="{e(p["topic"])}" data-year="{e(p["year"] or "")}" data-author="Angelo Mele"><p class="paper-label">{e(p["year"] or p["status"])}<span>{e(p["topic"])}</span></p><div><h3>{title}</h3><p>{detail}</p>'+ (f'<ul class="resources">{resources}</ul>' if resources else '')+f'<div class="paper-actions">{main_link}</div></div></article>'
 statuses=['Published','Working paper','In progress','Archive']
 topics=sorted({x['topic'] for x in PAPERS});years=sorted({x['year'] for x in PAPERS if x['year']},reverse=True)
 def options(vals):return ''.join(f'<option value="{e(x)}">{e(x)}</option>' for x in vals)

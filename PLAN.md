@@ -8,7 +8,7 @@
 - [x] Generate all static HTML and validate exact internal links against the original tree.
 - [x] Add reproducible Markdown-note workflow, sitemap and RSS.
 - [x] Add automated validation and browser screenshot artifact workflow (non-deploying).
-- [ ] Browser rendering QA: local Chromium executable absent; cloud browser could not reach local preview. Run GitHub Actions browser tests and inspect screenshot artifact before merging.
+- [x] Browser rendering QA via GitHub Actions: initial run passed all checks and generated 12 screenshots; inspected available desktop, tablet, mobile and dark-mode views. Final layout polish and docs require the subsequent PR run to pass before merging.
 - [ ] Review current bio, CV, research statuses, Scholar profile link and external destinations with Angelo; refresh if necessary.
 - [ ] Only after explicit approval and successful browser review, merge or deploy.
 
