@@ -1,0 +1,32 @@
+name: Website review
+on:
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify static output
+        run: |
+          python scripts/build.py
+          python scripts/check.py
+          git diff --exit-code
+      - name: Install Playwright
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Browser checks and screenshots
+        run: python scripts/browser_check.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: website-review-screenshots
+          path: docs/preview/*.jpg
+          if-no-files-found: warn
