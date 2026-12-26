@@ -36,10 +36,11 @@ assert [len(s['items']) for s in sections]==[12,6,4,3]
 html=(ROOT/'publications.html').read_text()
 assert html.count('class="publication"')==25
 assert all('class="publication"' in html for s in sections for x in s['items'])
-assert (ROOT/'writing.html').read_text().count('class="news-item"')==20
+updates=json.loads((ROOT/'content/updates.json').read_text())
+assert (ROOT/'writing.html').read_text().count('class="news-item"')==len(updates)
 for xml in ['sitemap.xml','feed.xml']:ElementTree.parse(ROOT/xml)
 if errors: print('\n'.join(errors));sys.exit(1)
-print(f'PASS: {len(PAGES)} pages, 25 research records, 20 updates, unique IDs and valid XML.')
+print(f'PASS: {len(PAGES)} pages, 25 research records, {len(updates)} updates, unique IDs and valid XML.')
 print(f'PASS: all internal links target generated files or exact case-sensitive paths in original repository; {len(external)} distinct external URLs checked structurally.')
 print('External destinations and contents of archived binary downloads are not verified by this offline check.')
 # Overlapping taxonomy and program links must stay consistent with the source records.
