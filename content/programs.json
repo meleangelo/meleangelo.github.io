@@ -67,8 +67,7 @@
     ],
     "kind": "markets",
     "resources": [
-      "[LLM pricing experiments](https://github.com/meleangelo/llm_experiments/tree/main/llm_pricing): ongoing simulations of pricing decisions with LLM agents.",
-      "[OASIS — my fork](https://github.com/meleangelo/oasis): LLM-based social interaction simulations."
+      "[LLM pricing experiments](https://github.com/meleangelo/llm_experiments/tree/main/llm_pricing): ongoing simulations of pricing decisions with LLM agents."
     ]
   }
 ]

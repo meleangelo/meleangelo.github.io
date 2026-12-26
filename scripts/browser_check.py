@@ -28,7 +28,7 @@ try:
       assert 'Spring I 2024, Spring 2025' in page.locator('main').inner_text()
     if path=='projects.html':
       assert 'Ongoing research & code' in page.locator('#ai-markets').inner_text()
-      assert page.locator('#ai-markets a[href="https://github.com/meleangelo/oasis"]').count()==1
+      assert page.locator('#ai-markets a[href="https://github.com/meleangelo/oasis"]').count()==0
       assert page.locator('#ai-markets a[href="https://github.com/meleangelo/llm_experiments/tree/main/llm_pricing"]').count()==1
       assert 'not completed results' not in page.locator('main').inner_text()
     if name=='desktop' and path=='index.html':
