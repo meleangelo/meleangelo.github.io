@@ -53,7 +53,7 @@ def paper_link(p):
 def program_card(x):
     return f'''<article class="program-card" id="{e(x['id'])}"><p class="kicker">{e(x['category'])}</p><h3>{link(x['title'],'projects.html#'+x['id'])}</h3><p>{e(x['description'])}</p>{link('Explore project →','projects.html#'+x['id'],'text-link')}</article>'''
 def mini_paper(p):
-    return f'<article class="mini-paper"><p class="meta">{e(p["year"] or p["status"])} · {e(p["topic"])}</p><h3>{paper_link(p)}</h3><p>{md(p["details"])}</p></article>'
+    return f'<article class="mini-paper"><p class="meta">{e(p["year"] or p["status"])} · {e(" · ".join(p["tags"]))}</p><h3>{paper_link(p)}</h3><p>{md(p["details"])}</p></article>'
 def news_list(items):
     return '<div class="news-list">'+''.join(f'<article class="news-item"><time>{e(a["date"])}</time><p>{md(a["text"])}</p></article>' for a in items)+'</div>'
 feature=PROGRAMS[0]
@@ -62,16 +62,19 @@ intro=f'''<section class="hero container"><div class="hero-copy"><p class="kicke
 body=intro+f'''<section class="container section research-home">{section_head('Research programs','All research →','research.html')}<article class="feature"><div class="feature-copy"><p class="kicker">{e(feature['category'])}</p><h3>{link(feature['title'],'projects.html#'+feature['id'])}</h3><p>{e(feature['description'])}</p>{link('Explore project →','projects.html#'+feature['id'],'text-link')}</div><figure class="network-figure"><canvas class="network-canvas" width="480" height="250" role="img" aria-label="Illustration of software packages and the dependency links between them"></canvas><figcaption>Dependency network · conceptual illustration</figcaption></figure></article><div class="program-grid">{''.join(program_card(p) for p in PROGRAMS[1:])}</div></section>
 <section class="container section">{section_head('Selected publications','Publication archive →','publications.html')}<div class="selected-papers">{''.join(mini_paper(p) for p in sel if p)}</div></section>
 <section class="container section">{section_head('Research & career updates','All updates →','writing.html')}{news_list(UPDATES[:3])}</section>'''
-layout('index','Economics of networks, markets and AI',P['intro'],body)
+layout('index',P['headline'],P['intro'],body)
 layout('research','Research','Research programs spanning network economics, econometrics, pricing and AI.',
 header('Research','Research programs','My work studies how interactions and incentives shape economic outcomes, using structural models and computational methods.')+f'<section class="container section"><div class="program-grid research-grid">{"".join(program_card(p) for p in PROGRAMS)}</div></section><section class="container section callout"><h2>Publications and working papers</h2><p>Browse the full research record, including replication files, software and prior work.</p>{link("Search publications →","publications.html","button primary")}</section>')
 details=''
 for x in PROGRAMS:
     related=[getpaper(t) for t in x['papers']]
     resources=''.join(f'<li>{paper_link(p)} <span class="meta">· {e(p["status"])}</span></li>' for p in related if p)
+    details+=''.join(f'<span id="{e(alias)}"></span>' for alias in x.get('legacy_ids',[]))
     details+=f'<article class="project-detail" id="{e(x["id"])}"><p class="kicker">{e(x["category"])}</p><h2>{e(x["title"])}</h2><div class="detail-grid"><div><h3>Research questions</h3><p>{e(x["detail"])}</p></div><div><h3>{"Related research" if resources else "Agenda"}</h3>'+ (f'<ul class="related">{resources}</ul>' if resources else '<p>Pricing and demand estimation; causal inference and experimentation; economic behavior in agent-based systems. This section describes a research direction, not completed results.</p>')+'</div></div></article>'
 layout('projects','Research projects','Detailed research programs and related papers.',
 header('Research','Projects & research agenda','Explore research questions, methods, publications and software by program.')+f'<section class="container section project-list">{details}</section>')
+def tag_list(p):
+    return "".join(f'<span class="paper-tag">{e(tag)}</span>' for tag in p["tags"])
 def paper_row(p):
     id=slug(p['title'])
     resources=''.join('<li>'+md(x)+'</li>' for x in p['resources'])
@@ -82,13 +85,13 @@ def paper_row(p):
     # Title includes full publication title; link primary paper when available.
     title=link(p['title'],p['url']) if p['url'] else e(p['title'])
     detail=md(p['details'])
-    return f'<article id="{id}" class="publication" data-status="{e(p["status"])}" data-topic="{e(p["topic"])}" data-year="{e(p["year"] or "")}" data-author="Angelo Mele"><p class="paper-label">{e(p["year"] or p["status"])}<span>{e(p["topic"])}</span></p><div><h3>{title}</h3><p>{detail}</p>'+ (f'<ul class="resources">{resources}</ul>' if resources else '')+f'<div class="paper-actions">{main_link}</div></div></article>'
+    return f'<article id="{id}" class="publication" data-status="{e(p["status"])}" data-tags="{e(json.dumps(p["tags"]))}" data-year="{e(p["year"] or "")}" data-author="Angelo Mele"><p class="paper-label">{e(p["year"] or p["status"])}<span class="paper-tags">{tag_list(p)}</span></p><div><h3>{title}</h3><p>{detail}</p>'+ (f'<ul class="resources">{resources}</ul>' if resources else '')+f'<div class="paper-actions">{main_link}</div></div></article>'
 statuses=['Published','Working paper','In progress','Archive']
-topics=sorted({x['topic'] for x in PAPERS});years=sorted({x['year'] for x in PAPERS if x['year']},reverse=True)
+topics=sorted({tag for x in PAPERS for tag in x['tags']});years=sorted({x['year'] for x in PAPERS if x['year']},reverse=True)
 def options(vals):return ''.join(f'<option value="{e(x)}">{e(x)}</option>' for x in vals)
-filters=f'''<form class="filters" role="search"><label>Search <input id="paper-search" type="search" placeholder="Title, author, keyword"></label><label>Status <select id="status-filter"><option value="">All statuses</option>{options(statuses)}</select></label><label>Topic <select id="topic-filter"><option value="">All topics</option>{options(topics)}</select></label><label>Year <select id="year-filter"><option value="">All years</option>{options(years)}</select></label><button type="button" id="reset-filters" class="button secondary">Reset</button></form><p class="result-count" id="result-count" aria-live="polite">{len(PAPERS)} entries</p>'''
+filters=f'''<form class="filters" role="search"><label>Search <input id="paper-search" type="search" placeholder="Title, author, keyword"></label><label>Status <select id="status-filter"><option value="">All statuses</option>{options(statuses)}</select></label><label>Tag <select id="topic-filter"><option value="">All tags</option>{options(topics)}</select></label><label>Year <select id="year-filter"><option value="">All years</option>{options(years)}</select></label><button type="button" id="reset-filters" class="button secondary">Reset</button></form><p class="result-count" id="result-count" aria-live="polite">{len(PAPERS)} entries</p>'''
 sections=''.join(f'<section class="pub-section"><h2>{label}</h2>'+''.join(paper_row(p) for p in PAPERS if p['status']==status)+'</section>' for status,label in zip(statuses,['Publications','Working papers','Work in progress','Earlier work']))
-layout('publications','Publications & working papers','Publications, working papers and replication resources.',header('Research archive','Publications & working papers','Search by title, author, topic, year or status. Full-text and replication links are available where provided.')+f'<div class="container section publications">{filters}{sections}<p id="empty-results" hidden>No results match your filters.</p></div>')
+layout('publications','Publications & working papers','Publications, working papers and replication resources.',header('Research archive','Publications & working papers','Search by title, author, tag, year or status. Papers can belong to multiple themes; selecting a tag matches any of a paper’s tags. Full-text and replication links are available where provided.')+f'<div class="container section publications">{filters}{sections}<p id="empty-results" hidden>No results match your filters.</p></div>')
 software=''
 for x in SOFTWARE:
     p=getpaper(x['related'])

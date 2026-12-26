@@ -3,7 +3,7 @@
 | Original | Redesigned |
 |---|---|
 | index.Rmd / index.html | Home, About, and Notes & Updates: original introductory themes plus 20 original announcements; source and legacy HTML retained |
-| research.Rmd / research.html | Five thematic programs, detailed project page, publication archive: 12 publications, 6 working papers, 4 in progress, 3 earlier projects; links and supplements retained |
+| research.Rmd / research.html | Four overlapping thematic programs, detailed project page, publication archive: 12 publications, 6 working papers, 4 in progress, 3 earlier projects; links and supplements retained |
 | teaching.Rmd / teaching.html | Full original teaching record |
 | contact.Rmd / contact.html | Public Gmail address from original homepage; original JHU contact remains in original source and legacy HTML, no longer prominent because it may be outdated |
 | links.Rmd / links.html | Both existing academic seminar links |

@@ -19,7 +19,7 @@ Open http://localhost:8000/. The committed HTML also works directly on GitHub Pa
 
 - `content/profile.json`: name, biography, links and homepage statement.
 - `content/programs.json`: research programs and links to existing paper records.
-- `content/publications.json`: publications, working papers, work in progress, archived projects; optional `doi`, `abstract`, `bibtex` values.
+- `content/publications.json`: publications, working papers, work in progress, archived projects; overlapping `tags` (shown and matched by the tag filter); optional `doi`, `abstract`, `bibtex` values.
 - `content/software.json`: software and replication resources.
 - `content/updates.json`: dated announcements.
 - `content/notes/`: optional dated Markdown articles. Pandoc is required when a note is present; its HTML5/MathML output supports equations, fenced code blocks and tables. Start each note with `# Title`.
