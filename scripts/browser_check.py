@@ -26,6 +26,13 @@ try:
       assert 'Senior Economist on the Pricing and Promotions Optimization Science (P2OS) team at Amazon' in page.locator('main').inner_text()
     if path=='teaching.html':
       assert 'Spring I 2024, Spring 2025' in page.locator('main').inner_text()
+    if path=='research.html' and w>720:
+      ai=page.locator('#ai-markets').bounding_box()
+      social=page.locator('#social-interactions').bounding_box()
+      econometrics=page.locator('#network-econometrics').bounding_box()
+      assert abs(ai['x']-econometrics['x'])<1
+      assert abs(ai['y']-social['y'])<1 and ai['x']>social['x']
+      assert ai['y']>=econometrics['y']+econometrics['height']-1
     if path=='projects.html':
       assert 'Ongoing research & code' in page.locator('#ai-markets').inner_text()
       assert page.locator('#ai-markets a[href="https://github.com/meleangelo/oasis"]').count()==0

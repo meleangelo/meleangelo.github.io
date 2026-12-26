@@ -11,7 +11,7 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .note-body{overflow-wrap:anywhere}.note-body pre,.publication pre{overflow:auto;background:var(--surface);border:1px solid var(--line);padding:1rem;max-width:100%;font-size:.9rem}.note-body table{border-collapse:collapse;width:100%;display:block;overflow-x:auto}.note-body td,.note-body th{padding:.65rem;border:1px solid var(--line);text-align:left}.note-body math[display=block]{overflow-x:auto;max-width:100%}
 
-/* Final visual QA: balance the editorial headline, fill the last research row, and keep the footer at the viewport edge on short pages. */
-body{min-height:100vh;display:flex;flex-direction:column}main{flex:1}.hero h1{text-wrap:balance}.research-grid .program-card:last-child{grid-column:1/-1}
+/* Final visual QA: balance the editorial headline and keep the footer at the viewport edge on short pages. */
+body{min-height:100vh;display:flex;flex-direction:column}main{flex:1}.hero h1{text-wrap:balance}
 
 .paper-tags{display:flex;flex-wrap:wrap;gap:.3rem;margin-top:.5rem}.paper-label .paper-tag{display:inline-block;margin:0;padding:.15rem .4rem;border:1px solid var(--line);border-radius:2px;font-size:.7rem;line-height:1.4}
