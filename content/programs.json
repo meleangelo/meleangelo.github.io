@@ -1,0 +1,73 @@
+[
+  {
+    "id": "network-formation",
+    "title": "Economics of network formation",
+    "category": "Structural economics · Networks",
+    "description": "How individuals, organizations and software developers form connections, and how their choices shape economic outcomes and systemic risk.",
+    "detail": "This work studies strategic link formation, homophily, clustering and heterogeneity across individuals and firms. It also examines software dependency networks: how developers’ incentives shape digital infrastructure and the propagation of vulnerabilities. Structural models support counterfactual analysis of these networks.",
+    "papers": [
+      "A structural model of dense network formation",
+      "A Structural Model of Homophily and Clustering in Social Networks",
+      "A model of inter-organizational network formation",
+      "Homophily and Community Structure at Scale: An Application to a Large Professional Network",
+      "A structural model of business card exchange networks",
+      "A Strategic Model of Software Dependency Networks",
+      "Vulnerability Webs: Systemic Risk in Software Networks",
+      "Approximate Variational Estimation for a Model of Network Formation",
+      "Does school desegregation promote diverse interactions? An equilibrium model of segregation within schools",
+      "A structural model of firm collaborations with unobserved heterogeneity",
+      "Spectral estimation of a dynamic network formation model",
+      "Microeconomic foundations of a latent position network model"
+    ],
+    "kind": "formation",
+    "legacy_ids": [
+      "software-networks"
+    ]
+  },
+  {
+    "id": "network-econometrics",
+    "title": "Econometrics for large networks",
+    "category": "Methods · Computation",
+    "description": "Scalable structural and spectral methods for estimating social and economic network models, including neural approaches.",
+    "detail": "The methodological agenda develops estimation tools that make models of strategic interactions usable for large graphs: mean-field approximations, spectral embeddings, and neural estimation.",
+    "papers": [
+      "Spectral estimation of large stochastic blockmodels with discrete nodal covariates",
+      "Approximate Variational Estimation for a Model of Network Formation",
+      "Estimating Network Models using Neural Networks",
+      "On spectral algorithms for community detection in stochastic blockmodel graphs with vertex covariates",
+      "A Strategic Model of Software Dependency Networks",
+      "Homophily and Community Structure at Scale: An Application to a Large Professional Network",
+      "Vulnerability Webs: Systemic Risk in Software Networks",
+      "A structural model of business card exchange networks"
+    ],
+    "kind": "spectral"
+  },
+  {
+    "id": "social-interactions",
+    "title": "Social interactions and inequality",
+    "category": "Policy · Computational social science",
+    "description": "How social connections and community structure influence segregation, labor-market outcomes, and generosity.",
+    "detail": "Research on the relationship between the structure of interactions and individual or aggregate outcomes. Applications include school integration, employment relations, and social contagion.",
+    "papers": [
+      "Does school desegregation promote diverse interactions? An equilibrium model of segregation within schools",
+      "Latent Communities in Employment Relations and Wage Distributions: A Network Approach",
+      "Viral Altruism? Generosity and social contagion in online networks",
+      "Poisson Indices of Segregation"
+    ],
+    "kind": "social"
+  },
+  {
+    "id": "ai-markets",
+    "title": "AI, pricing and economic agents",
+    "category": "Ongoing research",
+    "description": "Ongoing research on LLM-based social simulations, neural estimation of network models, pricing and economic decision-making.",
+    "detail": "My ongoing research explores social and economic interactions through simulations with large language model (LLM) agents, alongside neural-network methods for estimating network models. Related questions include how agents learn and interact, how to evaluate AI-assisted decisions, and how causal inference and structural models can inform pricing and market outcomes.",
+    "papers": [
+      "Estimating Network Models using Neural Networks"
+    ],
+    "kind": "markets",
+    "resources": [
+      "[LLM pricing experiments](https://github.com/meleangelo/llm_experiments/tree/main/llm_pricing): ongoing simulations of pricing decisions with LLM agents."
+    ]
+  }
+]

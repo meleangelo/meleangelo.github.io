@@ -1,0 +1,34 @@
+# Decisions
+
+## Independent research lab rather than a conventional academic CV
+The homepage organizes substantive research into four programs and highlights papers, code and updates. The design uses warm paper, deep green, restrained terracotta, serif titles, a real archived portrait and a clearly labeled conceptual dependency-network illustration. The design is original; the site does not claim to represent a formal institution or staffed lab.
+
+## Framework
+The old site uses R Markdown and Bootstrap 3 with pre-rendered root HTML. Quarto would be a good long-term option for an extensive technical blog, and Astro would offer flexible components; neither was available locally without dependency installation. For this first implementation, a single dependency-free Python generator produces the existing static URL scheme from structured JSON data and the preserved teaching R Markdown. Optional new Markdown notes use installed Pandoc with MathML. Plain HTML/CSS/JS avoids a bundler, NPM dependency updates and migration of many binaries. The generated files are checked into the repository for GitHub Pages.
+
+## Source of truth
+The public August 2025 repository is the primary source of facts and publication metadata. The original Rmds, site libraries, photograph, CV and files are not removed. There are legacy copies of replaced HTML pages at root (legacy-*.html). Existing URLs continue to resolve. The website content uses Wayfair in the past tense, based on Angelo's stated departure; no new employer or departure date is asserted. Confirm this before merge. The existing academic CV is intentionally unchanged and may need refreshing.
+
+Research directions in AI and pricing are framed as questions, not claimed completed research, performance results or a formal lab. A verified CRAN package (bigergm) and the verified 2014 Marketing Letters publication date/DOI were added. Unverified abstracts, author order and BibTeX records are not inferred. The publication renderer supports those fields if supplied. Google Scholar points to a search rather than a guessed personal profile URL.
+
+## Deployment
+Keep all work on the website-redesign branch; draft PR only. The CI workflow validates and captures renders rather than deploying. The existing Pages publishing configuration should be confirmed by Angelo before merge or enabling a GitHub Actions deploy workflow. Merging to the currently configured publishing branch may automatically change production.
+
+## Focused content review — December 25, 2026
+- Headline is exactly “Networks, markets and AI”. The intro uses verified areas of expertise from a prior application resume: econometric modeling, causal inference, machine learning, network science and counterfactual simulation. No private employer projects, metrics, new credentials or current role are added. That resume is older than the departure context already recorded here; it does not establish a current employer. The specific LinkedIn/social-simulation application versions were not located.
+- Four programs remain. Software dependencies and systemic risk belong to economics of network formation, now the homepage feature. The existing projects.html#software-networks fragment remains as an alias to that program.
+- Every paper has a nonempty tags array, replacing the exclusive topic field. Filtering matches membership in any tag; search/status/year still combine with that selection. Related-paper lists remain curated and may cross-list the same underlying publication.
+- All 25 records were reviewed. Homophily/community structure at scale, business-card networks and software networks cross-list formation and large-network econometrics. Spectral SBM/covariate and neural-estimation papers carry Machine learning tags; spectral embeddings and neural estimation are method labels, not claims about AI market agents. Variational inference alone is not labeled AI or ML. Sparse in-progress/archive records receive conservative title-supported tags, with no new method/results assertions. The AI/pricing program remains explicitly an agenda.
+- The strategic software dependency paper gains the requested CRAN bigergm resource. Existing venues, authors, status, dates, DOI, paper URLs and resource links are retained.
+- Angelo subsequently confirmed his prior Wayfair Pricing Algorithms role and Assistant/Associate Professor of Economics roles at Johns Hopkins Carey Business School. Both homepage and About now include this history in past tense, without employment dates or a current-role claim.
+
+## Owner-confirmed biography, teaching and ongoing research — December 25, 2026
+- Angelo supplied his current title: Senior Economist on Amazon's Pricing and Promotions Optimization Science (P2OS) team. Use his supplied introduction on Home and About and in their descriptions, with minor grammar fixes (“on the team”, “work and research focus”). This supersedes the earlier decision to omit a current employer. No employer project details or employment dates are inferred.
+- Added Spring 2025 to Nonlinear Econometrics for Finance, MS Finance. The owner specified Spring rather than Spring I; retain that wording without inferring a session.
+- AI, pricing and economic agents now describes ongoing research, including LLM social simulations and neural-network estimation of network models. Cross-list the existing neural-estimation working paper here and in network econometrics, without changing its publication status. Replace the explicit “not completed results” disclaimer with natural ongoing-research language.
+- Angelo selected LLM pricing and OASIS. Verified the public llm_experiments README and llm_pricing directory; link directly to that project and label OASIS as his fork. These are ongoing code projects, not added publications or claims of authorship of the upstream OASIS research.
+- Follow-up: at Angelo’s request, removed OASIS from the AI research agenda. Retained LLM pricing and the neural-estimation working paper; the OASIS repository itself is unchanged.
+- Added the owner-supplied November 2026 Amazon career update to Notes & Updates, preserving the supplied team wording. The shared update list also surfaces it in the homepage updates and RSS feed. All 20 prior announcements remain.
+
+## Academic CV replacement — December 25, 2026
+Replaced cv.pdf using the owner-provided September 2026 academic CV source, with Amazon Senior Economist (P2OS), November 2026–present, first under Current Appointments. Retained the JHU courtesy appointment. Moved Wayfair to Previous Appointments, August 2025–October 2026, using the confirmed end date; updated the employer header and last-updated date. Compiled with pdfLaTeX and visually checked all eight pages. The existing cv.pdf URL is unchanged. Other CV content was retained from the supplied source.

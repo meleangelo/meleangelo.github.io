@@ -1,0 +1,343 @@
+[
+  {
+    "section": "Publications",
+    "items": [
+      {
+        "title": "A Strategic Model of Software Dependency Networks",
+        "url": "https://dl.acm.org/doi/10.1145/3670865.3673519",
+        "details": "December 2024, with Cornelius Fritz, Co-Pierre Georg, Michael Schweinberger *Proceedings of the 25th ACM Conference on Economics and Computation EC24*, pp 863-892",
+        "resources": [
+          "[bigergm on CRAN](https://cran.r-project.org/package=bigergm): R package for estimating large network models"
+        ],
+        "year": 2024,
+        "doi": "10.1145/3670865.3673519",
+        "tags": [
+          "Network formation",
+          "Network econometrics",
+          "Large networks",
+          "Software networks",
+          "Systemic risk",
+          "Structural econometrics"
+        ]
+      },
+      {
+        "title": "Spectral estimation of large stochastic blockmodels with discrete nodal covariates",
+        "url": "files/grdpg_march2021.pdf",
+        "details": "December 2023 (with [Lingxin Hao](https://soc.jhu.edu/directory/lingxin-hao), [Joshua Cape](https://jcape1.github.io) and [Carey Priebe](https://www.ams.jhu.edu/~priebe/)), *Journal of Business and Economic Statistics* 41(4), pp 1364-1376",
+        "resources": [
+          "[grdpg](https://github.com/meleangelo/grdpg): R package to implement spectral methods for SBMs"
+        ],
+        "year": 2023,
+        "tags": [
+          "Network econometrics",
+          "Large networks",
+          "Machine learning",
+          "Spectral embeddings"
+        ]
+      },
+      {
+        "title": "A model of inter-organizational network formation",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0167268123002615",
+        "details": "(with [Shweta Gaonkar](http://shwetagaonkar.com)), October 2023,   *Journal of Economic Behavior and Organization* 214: 82-104",
+        "resources": [
+          "[Example of code](files/OnlineAppendix.pdf) and [data](files/data.Rdata): files to explain the estimation and counterfactual simulations in the paper. Data are fake (we cannot share the original data)."
+        ],
+        "year": 2023,
+        "tags": [
+          "Network formation",
+          "Structural econometrics"
+        ]
+      },
+      {
+        "title": "Homophily and Community Structure at Scale: An Application to a Large Professional Network",
+        "url": "files/PP-Article.pdf",
+        "details": "May 2023 (with Juan Nelson Martinez Dahbura, Shota Komatsu and Takanori Nishida),  *AEA Papers and Proceedings 2023*",
+        "resources": [],
+        "year": 2023,
+        "tags": [
+          "Network formation",
+          "Network econometrics",
+          "Large networks",
+          "Structural econometrics",
+          "Community structure"
+        ]
+      },
+      {
+        "title": "Approximate Variational Estimation for a Model of Network Formation",
+        "url": "https://direct.mit.edu/rest/article-abstract/105/1/113/98191/Approximate-Variational-Estimation-for-a-Model-of?redirectedFrom=fulltext",
+        "details": "Jan 2023, *Review of Economics and Statistics*  105 (1): 113–124 (with [Lingjiong Zhu](http://www.math.fsu.edu/People/faculty.php?id=1472) )",
+        "resources": [
+          "[`mfergm`](https://github.com/meleangelo/mfergm): Replication package\ton Github"
+        ],
+        "year": 2023,
+        "tags": [
+          "Network econometrics",
+          "Network formation",
+          "Large networks",
+          "Variational inference"
+        ]
+      },
+      {
+        "title": "On spectral algorithms for community detection in stochastic blockmodel graphs with vertex covariates",
+        "url": "https://arxiv.org/abs/2007.02156",
+        "details": "May 2022, *IEEE Transactions of Network Science and Engineering*, volume 9, issue 5, pp. 3373 - 3384 ([journal link](https://ieeexplore.ieee.org/document/9782588))  (with Cong Mu, Avanti Athreya, [Lingxin Hao](https://soc.jhu.edu/directory/lingxin-hao), [Joshua Cape](https://jcape1.github.io) and [Carey Priebe](https://www.ams.jhu.edu/~priebe/))",
+        "resources": [],
+        "year": 2022,
+        "tags": [
+          "Network econometrics",
+          "Large networks",
+          "Machine learning",
+          "Spectral methods",
+          "Community structure"
+        ]
+      },
+      {
+        "title": "A Structural Model of Homophily and Clustering in Social Networks",
+        "url": "files/homophily_dec2019_revisionJBES.pdf",
+        "details": "(June 2022), *Journal of Business and Economic Statistics*, vol. 40, issue 3, pages 1377-1389 ([journal version](https://www.tandfonline.com/doi/abs/10.1080/07350015.2021.1930013))",
+        "resources": [],
+        "year": 2022,
+        "doi": "10.1080/07350015.2021.1930013",
+        "tags": [
+          "Network formation",
+          "Structural econometrics",
+          "Community structure"
+        ]
+      },
+      {
+        "title": "Does school desegregation promote diverse interactions? An equilibrium model of segregation within schools",
+        "url": "files/segnet_revisionAEJ.pdf",
+        "details": "May 2020, *American Economic Journal: Economic Policy*, vol. 12, issue 2, pages 228-257 (previously circulated as: Segregation in Social Networks: A structural approach)",
+        "resources": [
+          "[Replication files](https://github.com/meleangelo/segnet)"
+        ],
+        "year": 2020,
+        "tags": [
+          "Social interactions",
+          "Network formation",
+          "Structural econometrics",
+          "Segregation"
+        ]
+      },
+      {
+        "title": "A structural model of dense network formation",
+        "url": "files/bayesnet_march2016.pdf",
+        "details": "May 2017, *Econometrica*, vol. 85, issue 3, pages 825-850 [(published version)](https://www.econometricsociety.org/publications/econometrica/2017/05/01/structural-model-dense-network-formation)",
+        "resources": [
+          "Online appendices: [A](files/bayesnet_march2016_appendixA.pdf) [B](files/bayesnet_march2016_appendixB.pdf) [C](files/bayesnet_march2016_appendixC.pdf) [D](files/bayesnet_march2016_appendixD.pdf) [E](files/bayesnet_march2016_appendixE.pdf)",
+          "[`netnew`](https://github.com/meleangelo/netnew): R package for replication"
+        ],
+        "year": 2017,
+        "tags": [
+          "Network formation",
+          "Network econometrics",
+          "Structural econometrics"
+        ]
+      },
+      {
+        "title": "Viral Altruism? Generosity and social contagion in online networks",
+        "url": "http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2441467",
+        "details": "March 2016, *Sociological Science* (with [Mario Macis](https://sites.google.com/site/mmacis/) and [Nicola Lacetera](https://sites.google.com/site/nicolacetera/) )",
+        "resources": [],
+        "year": 2016,
+        "tags": [
+          "Social interactions",
+          "Social contagion"
+        ]
+      },
+      {
+        "title": "Structural Models of Complementary Choices",
+        "url": "files/ComplementaryChoices.pdf",
+        "details": "2014, *Marketing Letters*, 25, 3, pp: 245-256 Springer (with Steve Berry, Ahmed Khwaja, Vineet Kumar, Andres Musalem, Ken Wilbur, Greg Allenby, Bharat Anand, Pradeep Chintagunta, Michael Hanemann, Przemek Jeziorski) *Choice Symposium Invited Submission from* Marketing Letters",
+        "resources": [],
+        "year": 2014,
+        "doi": "10.1007/s11002-014-9309-y",
+        "tags": [
+          "Markets",
+          "Structural econometrics"
+        ]
+      },
+      {
+        "title": "Poisson Indices of Segregation",
+        "url": "files/pps_applied.pdf",
+        "details": "(2013) *Regional Science and Urban Economics*  43, pages 65–85",
+        "resources": [
+          "[Example](files/webexample.zip): includes R code, R package, data for New York, readme files",
+          "Spatial Dissimilarity: [1990](files/sdism90_all.csv) [2000](files/sdism_all.csv) -- Spatial Exposure: [1990](files/sexp90_all.csv) [2000](files/sexp_all.csv) -- Spatial Fragmentation: [1990](files/sfrag90_all.csv)  [2000](files/sfrag_all.csv)"
+        ],
+        "year": 2013,
+        "tags": [
+          "Social interactions",
+          "Segregation"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Working papers,  submitted, revised",
+    "items": [
+      {
+        "title": "Estimating Network Models using Neural Networks",
+        "url": "https://arxiv.org/abs/2502.01810",
+        "details": "preliminary",
+        "resources": [],
+        "year": null,
+        "tags": [
+          "Network econometrics",
+          "Large networks",
+          "Machine learning",
+          "Neural estimation"
+        ]
+      },
+      {
+        "title": "Vulnerability Webs: Systemic Risk in Software Networks",
+        "url": "https://arxiv.org/abs/2402.13375",
+        "details": "(with Cornelius Fritz, [Co-Pierre Georg](https://cogeorg.github.io) and Michael Schweinberger), Submitted",
+        "resources": [],
+        "year": null,
+        "tags": [
+          "Network formation",
+          "Network econometrics",
+          "Large networks",
+          "Software networks",
+          "Systemic risk"
+        ]
+      },
+      {
+        "title": "Latent Communities in Employment Relations and Wage Distributions: A Network Approach",
+        "url": "",
+        "details": "(with Lingxin Hao, Joshua Cape, Avanti Athreya, Cong Mu and Carey Priebe), Submitted",
+        "resources": [],
+        "year": null,
+        "tags": [
+          "Social interactions",
+          "Community structure"
+        ]
+      },
+      {
+        "title": "A structural model of business card exchange networks",
+        "url": "https://arxiv.org/abs/2105.12704",
+        "details": "(with Juan Nelson Martinez Dahbura, Takanori Nishida and Shota Komatsu),",
+        "resources": [
+          "[lighthergm](https://github.com/sansan-inc/lighthergm): R library for scalable estimation of HERGMs"
+        ],
+        "year": null,
+        "tags": [
+          "Network formation",
+          "Network econometrics",
+          "Large networks",
+          "Structural econometrics"
+        ]
+      },
+      {
+        "title": "A structural model of firm collaborations with unobserved heterogeneity",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3267047",
+        "details": "(with [Shweta Gaonkar](http://shwetagaonkar.com)),",
+        "resources": [],
+        "year": null,
+        "tags": [
+          "Network formation",
+          "Structural econometrics"
+        ]
+      },
+      {
+        "title": "Creativity and Market Success: Evidence from the movie industry",
+        "url": "",
+        "details": "(with [Shweta Gaonkar](http://shwetagaonkar.com))",
+        "resources": [],
+        "year": null,
+        "tags": [
+          "Markets"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "New and in progress",
+    "items": [
+      {
+        "title": "Spectral estimation of a dynamic network formation model",
+        "url": "",
+        "details": "(with Avanti Athreya, Joshua Cape, Cong Mu, Lingxing Hao and Carey Priebe)",
+        "resources": [],
+        "year": null,
+        "tags": [
+          "Network econometrics",
+          "Network formation",
+          "Spectral methods"
+        ]
+      },
+      {
+        "title": "A variational exchange algorithm for Bayesian estimation of ERGM models",
+        "url": "",
+        "details": "",
+        "resources": [],
+        "year": null,
+        "tags": [
+          "Network econometrics",
+          "Variational inference",
+          "Bayesian estimation"
+        ]
+      },
+      {
+        "title": "Microeconomic foundations of a latent position network model",
+        "url": "",
+        "details": "",
+        "resources": [],
+        "year": null,
+        "tags": [
+          "Network formation",
+          "Structural econometrics"
+        ]
+      },
+      {
+        "title": "Network (video)games",
+        "url": "",
+        "details": "(with Micah Pollak and Phil Solimine)",
+        "resources": [],
+        "year": null,
+        "tags": [
+          "Social interactions"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Old stuff",
+    "items": [
+      {
+        "title": "Approximate Variational Inference for a Model of Social Interactions",
+        "url": "",
+        "details": "",
+        "resources": [],
+        "year": null,
+        "tags": [
+          "Network econometrics",
+          "Social interactions",
+          "Variational inference"
+        ]
+      },
+      {
+        "title": "Racial Segregation and Public School Expenditure",
+        "url": "files/LaFerraraMele.pdf",
+        "details": "(with [Eliana La Ferrara](http://didattica.unibocconi.eu/mypage/index.php?IdUte=49273&cognome=LA%20FERRARA&nome=ELIANA&urlBackMy=) )",
+        "resources": [],
+        "year": null,
+        "tags": [
+          "Social interactions",
+          "Segregation"
+        ]
+      },
+      {
+        "title": "Who is afraid of the big bad wolf? Do pedophiles live closer to schools?",
+        "url": "files/sexoff_paper.pdf",
+        "details": "",
+        "resources": [],
+        "year": null,
+        "tags": [
+          "Social interactions"
+        ]
+      }
+    ]
+  }
+]
