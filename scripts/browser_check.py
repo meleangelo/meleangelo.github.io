@@ -22,6 +22,15 @@ try:
     page.wait_for_load_state('networkidle')
     assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth'),(name,path,'horizontal overflow')
     assert page.locator('h1').count()==1,(name,path)
+    if path in ['index.html','about.html']:
+      assert 'Senior Economist on the Pricing and Promotions Optimization Science (P2OS) team at Amazon' in page.locator('main').inner_text()
+    if path=='teaching.html':
+      assert 'Spring I 2024, Spring 2025' in page.locator('main').inner_text()
+    if path=='projects.html':
+      assert 'Ongoing research & code' in page.locator('#ai-markets').inner_text()
+      assert page.locator('#ai-markets a[href="https://github.com/meleangelo/oasis"]').count()==1
+      assert page.locator('#ai-markets a[href="https://github.com/meleangelo/llm_experiments/tree/main/llm_pricing"]').count()==1
+      assert 'not completed results' not in page.locator('main').inner_text()
     if name=='desktop' and path=='index.html':
       assert page.locator('img').first.evaluate('el => el.complete && el.naturalWidth > 0')
     if path=='index.html':page.screenshot(path=str(ROOT/f'docs/preview/home-{name}.jpg'),type='jpeg',quality=85,full_page=True)

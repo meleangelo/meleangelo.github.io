@@ -59,10 +59,16 @@
   {
     "id": "ai-markets",
     "title": "AI, pricing and economic agents",
-    "category": "Research direction",
-    "description": "Economic decision-making with AI: pricing, causal experimentation, demand estimation, and agent-based simulation.",
-    "detail": "This research direction builds on experience in applied econometrics, machine learning and pricing algorithms. Questions include how economic agents learn and interact, how to evaluate AI-assisted decisions, and how structural models can inform pricing and market outcomes. This agenda is distinct from the machine-learning methods used in network estimation; papers using spectral or neural methods are tagged in the publication archive.",
-    "papers": [],
-    "kind": "markets"
+    "category": "Ongoing research",
+    "description": "Ongoing research on LLM-based social simulations, neural estimation of network models, pricing and economic decision-making.",
+    "detail": "My ongoing research explores social and economic interactions through simulations with large language model (LLM) agents, alongside neural-network methods for estimating network models. Related questions include how agents learn and interact, how to evaluate AI-assisted decisions, and how causal inference and structural models can inform pricing and market outcomes.",
+    "papers": [
+      "Estimating Network Models using Neural Networks"
+    ],
+    "kind": "markets",
+    "resources": [
+      "[LLM pricing experiments](https://github.com/meleangelo/llm_experiments/tree/main/llm_pricing): ongoing simulations of pricing decisions with LLM agents.",
+      "[OASIS — my fork](https://github.com/meleangelo/oasis): LLM-based social interaction simulations."
+    ]
   }
 ]

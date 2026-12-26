@@ -63,7 +63,7 @@ for title in [papers[i]['title'] for i in (0,3,13,15)]:
 assert 'Machine learning' in papers[1]['tags'] and 'Spectral embeddings' in papers[1]['tags']
 assert 'Machine learning' in papers[12]['tags'] and 'Neural estimation' in papers[12]['tags']
 assert 'Machine learning' not in papers[4]['tags']
-assert not next(x for x in programs if x['id']=='ai-markets')['papers']
+assert papers[12]['title'] in next(x for x in programs if x['id']=='ai-markets')['papers']
 assert any('https://cran.r-project.org/package=bigergm' in v for v in papers[0]['resources'])
 class PaperTags(HTMLParser):
  def __init__(self):super().__init__();self.records=[];self.options=[]
