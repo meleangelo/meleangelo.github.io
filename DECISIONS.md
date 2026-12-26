@@ -29,3 +29,6 @@ Keep all work on the website-redesign branch; draft PR only. The CI workflow val
 - Angelo selected LLM pricing and OASIS. Verified the public llm_experiments README and llm_pricing directory; link directly to that project and label OASIS as his fork. These are ongoing code projects, not added publications or claims of authorship of the upstream OASIS research.
 - Follow-up: at Angelo’s request, removed OASIS from the AI research agenda. Retained LLM pricing and the neural-estimation working paper; the OASIS repository itself is unchanged.
 - Added the owner-supplied November 2026 Amazon career update to Notes & Updates, preserving the supplied team wording. The shared update list also surfaces it in the homepage updates and RSS feed. All 20 prior announcements remain.
+
+## Academic CV replacement — December 25, 2026
+Replaced cv.pdf using the owner-provided September 2026 academic CV source, with Amazon Senior Economist (P2OS), November 2026–present, first under Current Appointments. Retained the JHU courtesy appointment. Moved Wayfair to Previous Appointments, August 2025–October 2026, using the confirmed end date; updated the employer header and last-updated date. Compiled with pdfLaTeX and visually checked all eight pages. The existing cv.pdf URL is unchanged. Other CV content was retained from the supplied source.
