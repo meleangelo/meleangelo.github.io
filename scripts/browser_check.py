@@ -23,7 +23,7 @@ try:
     assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth'),(name,path,'horizontal overflow')
     assert page.locator('h1').count()==1,(name,path)
     if path in ['index.html','about.html']:
-      assert 'Senior Economist on the Pricing and Promotions Optimization Science (P2OS) team at Amazon' in page.locator('main').inner_text()
+      assert 'Senior Economist on the Pricing and Promotion Optimization Science (P2OS) team at Amazon' in page.locator('main').inner_text()
     if path=='teaching.html':
       assert 'Spring I 2024, Spring 2025' in page.locator('main').inner_text()
     if path=='research.html' and w>720:
