@@ -42,7 +42,7 @@ I also had affiliations at the [Hopkins Population Center](https://popcenter.jhu
 
 [June 2024](): Paper on software networks was presented at EC24 in Yale
 
-[April 2024](): Presented at the Conference on Peer Effects and Networks at Tippie SChool of Business - University of Iowa
+[April 2024](): Presented at the Conference on Peer Effects and Networks at Tippie School of Business - University of Iowa
 
 [February 2024](): New version of the working paper [A Strategic Model of Software Dependency Networks](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4318082) with [Co-Pierre Georg](https://cogeorg.github.io), Cornelius Fritz and Michael Schweinberger. 
 
@@ -50,7 +50,7 @@ I also had affiliations at the [Hopkins Population Center](https://popcenter.jhu
 
 [August 2023](): I started my sabbatical at UPENN Economics Department. 
 
-[August 2023](): [A model of inter-organizational network formation](files/firmnetworks_ergm_may2023.pdf) (with [Shweta Gaonkar](http://shwetagaonkar.com)) has been accepted at *Journal of Economic Behavior and Organization*. We study a model of network formation with application to the venture capital co-investment decisions. We also show how entry or minimum capital requirements modify the structure of the network, by simulating the estimated model in these couterfactual scenarios. 
+[August 2023](): [A model of inter-organizational network formation](files/firmnetworks_ergm_may2023.pdf) (with [Shweta Gaonkar](http://shwetagaonkar.com)) has been accepted at *Journal of Economic Behavior and Organization*. We study a model of network formation with application to the venture capital co-investment decisions. We also show how entry or minimum capital requirements modify the structure of the network, by simulating the estimated model in these counterfactual scenarios. 
 
 [May 2023](): [Homophily and Community Structure at Scale: An Application to a Large Professional Network](files/PP-Article.pdf), (with Juan Nelson Martinez Dahbura, Shota Komatsu and Takanori Nishida), is now out in *AEA Papers and Proceedings 2023*. We study the formation of professional networks using data from Eight, a contact management and social network app from Sansan, Inc. in Japan. We find homophily and shared contacts are the main determinants of professional contacts, using a structural modeling approach and a scalable estimation method for large networks.
 
